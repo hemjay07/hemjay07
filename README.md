@@ -2,8 +2,7 @@
 
 **Frontend engineer at [Mono](https://mono.co) (YC W21). Building clinical AI evaluation infrastructure.**
 
-I focus on the harder problem: making clinical AI behave reliably in deployment contexts that benchmarks don't test for. MD background taught me to debug systematically.
-
+I focus on getting clinical AI to behave reliably in deployment contexts that benchmarks don't test for. 
 ---
 
 #### What I'm working on
